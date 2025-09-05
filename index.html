@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cheers to 21!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      background: radial-gradient(ellipse at center, rgba(162,123,204,1) 0%, rgba(108,82,153,1) 100%);
+      min-height: 100vh;
+      margin: 0;
+      font-family: "Lato", sans-serif;
+    }
+    .cake {
+      position: relative;
+      width: 480px;
+      height: 470px;
+      margin: 60px auto 0 auto;
+      border-radius: 30px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      background: linear-gradient(145deg, #f7c6d0, #f1a3b4);
+    }
+    .cake:after {
+      content: "";
+      display: block;
+      background: #ebe3e1;
+      border-radius: 120px;
+      position: absolute;
+      bottom: 0;
+      margin-bottom: 195px;
+      left: 0;
+      width: 100%;
+      height: 16px;
+      z-index: 0;
+    }
+    .candles {
+      position: absolute;
+      top: 58px;
+      left: 50%;
+      width: 420px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      transform: translateX(-50%);
+      z-index: 3;
+    }
+    .candle {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 50px;
+    }
+    .body {
+      width: 10px;
+      height: 50px;
+      background: linear-gradient(135deg, #fffacd, #f7d18b);
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(172, 135, 47, 0.8);
+      margin-top: 2px;
+      transition: box-shadow 0.3s ease;
+    }
+    .fuego {
+      width: 10px;
+      height: 12px;
+      border-radius: 60%;
+      background: radial-gradient(ellipse at center, #fffad1 70%, #ffd700 100%);
+      box-shadow: 0 0 10px 4px #ffd70080;
+      margin-bottom: 0;
+      animation: flame 2s infinite;
+      cursor: pointer;
+    }
+    @keyframes flame {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scaleY(1.3) scaleX(0.85); opacity: 0.7; }
+    }
+    .cobertura {
+      position: absolute;
+      top: 94px;
+      left: 50%;
+      width: 430px;
+      height: 54px;
+      background: linear-gradient(180deg, #fff9f4, #f9ebe6);
+      border-radius: 20px;
+      box-shadow: inset 0 0 12px #fff1cc;
+      z-index: 2;
+      transform: translateX(-50%);
+    }
+    .bizcocho {
+      position: absolute;
+      top: 148px;
+      left: 50%;
+      width: 410px;
+      height: 112px;
+      background: linear-gradient(145deg, #ff4885, #d47a8a);
+      border-radius: 0 0 0px 0px / 0 0 0px 0px;
+      box-shadow: inset 0 5px 15px rgba(255, 255, 255, 0.15);
+      z-index: 1;
+      transform: translateX(-50%);
+    }
+    .bizcocho:after,
+    .bizcocho:before {
+      background: rgba(236, 231, 227, 0.6);
+      position: absolute;
+      content: "";
+      left: 0;
+      width: 100%;
+      height: 18px;
+    }
+    .bizcocho:after {
+      top: 38px;
+    }
+    .bizcocho:before {
+      top: 72px;
+    }
+    h1, p {
+      font-weight: 300;
+      font-style: italic;
+      text-align: center;
+      width: 100%;
+      user-select: none;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      margin: 0;
+    }
+    h1 {
+      color: #6d3826;
+      font-size: 2em;
+      top: 275px;
+    }
+    p {
+      color: rgba(255, 255, 255, 1);
+      font-size: 1em;
+      line-height: 2em;
+      top: 320px;
+    }
+  </style>
+</head>
+<body>
+  <div class="cake">
+    <div class="candles">
+      <div class="candle"><div class="fuego" id="fire0"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire1"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire2"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire3"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire4"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire5"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire6"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire7"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire8"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire9"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire10"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire11"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire12"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire13"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire14"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire15"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire16"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire17"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire18"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire19"></div><div class="body"></div></div>
+      <div class="candle"><div class="fuego" id="fire20"></div><div class="body"></div></div>
+    </div>
+    <div class="cobertura"></div>
+    <div class="bizcocho"></div>
+    <h1>Cheers to 21!</h1>
+    <p><b>Happiest  Birthdayy Urvi</b><br>
+     Can't really digest how we are growing up so quickly. Hope you achieve everything you ever wished for.<br>Wishing you Lots of love ,happiness and fun.</p>
+  </div>
+
+  <audio id="backgroundMusic" loop>
+    <source src="happy_birthday.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <audio id="birthdaySong" src="hbd.mp3" preload="auto"></audio>
+
+
+<script>
+(async function() {
+  const birthdaySong = document.getElementById("birthdaySong");
+  const flames = [];
+  const blownOut = Array(21).fill(false);
+
+  for (let i = 0; i < 21; i++) {
+    let flame = document.getElementById("fire" + i);
+    flames.push(flame);
+    flame.addEventListener("click", () => {
+      if (flame.style.display === "none") {
+        flame.style.display = "block";
+        blownOut[i] = false;
+      }
+    });
+  }
+
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    await audioContext.audioWorklet.addModule('flame-processor.js');
+
+    const analyser = audioContext.createAnalyser();
+    analyser.smoothingTimeConstant = 0.8;
+    analyser.fftSize = 1024;
+
+    const source = audioContext.createMediaStreamSource(stream);
+    source.connect(analyser);
+
+    const flameNode = new AudioWorkletNode(audioContext, 'flame-processor');
+    source.connect(flameNode);
+
+    flameNode.port.onmessage = (event) => {
+      const average = event.data.average * 100; // scale volume
+
+      flames.forEach((f, idx) => {
+        if (!blownOut[idx] && average > 1 + idx * 3) {
+          f.style.display = "none";
+          blownOut[idx] = true;
+        }
+      });
+
+      if (blownOut.every(status => status)) {
+        if (birthdaySong.paused) birthdaySong.play();
+      }
+    };
+  } catch (err) {
+    console.error("Error accessing microphone:", err);
+  }
+})();
+</script>
+
+
+
+</body>
+</html>
